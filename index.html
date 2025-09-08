@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Login</title>
+     <link rel="stylesheet" href="css/all.min.css">
+     <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+        <nav class="navbar navbar-expand-lg  shadow fixed-top d-none">
+  <div class="container">
+    <a class="navbar-brand text-light text-decoration-none" href="#">SMART LOGIN</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+    <a class="nav-link btn btn-outline-warning " href="" onclick="logout()">Logout</a>
+
+      </ul>
+   
+    </div>
+  </div>
+</nav>
+ 
+
+
+       <div class="container my-5 text-center all ">
+             
+                <div class="mx-auto w-75 group p-5">
+                 <h1>Smart Login System</h1>
+                 <input id="signinEmail" class="form-control my-3 " placeholder="Enter your email" type="text">
+                 <input id="loginPassword" class="form-control my-3" placeholder="Enter your password" type="password">
+                  <p class="text-danger d-none">All inputs is required</p>
+                  <p class=" cheak text-danger d-none">Enter Correct email and pass</p>
+                  <button onclick="login()" class="btn btn-login w-100 my-3">Login</button>
+                  <p class="text-white">Don’t have an account? <button onclick="signUpEnter();" class="edit">Sign Up</button></p>
+                  
+               </div>
+
+
+                 <div class="mx-auto w-75 group p-5 d-none">
+                 <h1>Smart Login System</h1>
+                 <input oninput="validateForm(this);" id="signupName" class="form-control my-3" placeholder="Enter your name" type="text">
+                 <p class="text-danger d-none">Enter name contain 3 to 15 char</p>
+                 <input oninput="validateForm(this);" id="signupEmail" class="form-control my-3 " placeholder="Enter your email" type="text">
+                 <p class="text-danger d-none">Enter Email Corect ex. name@gmail.com</p>
+                 <input oninput="validateForm(this);" id="signinPassword" class="form-control my-3" placeholder="Enter your password" type="password">
+                 <p class="text-danger d-none">Enter pass contain: 3 12 char  and capital letter and special character  </p>
+                  <p class="text-danger already-exists d-none">email already exists</p>
+
+                  <p class=" required text-danger d-none mt-4">All inputs is required</p>
+                  <p id="sucess" class="text-success m-3 d-none">Success</p>
+                  <button onclick="signUp()" class="btn btn-login w-100 my-3">Sign Up</button>
+                  <p class="text-white">You have an account? <button onclick="signUpOut();" class="edit" >Sign in</p>              
+                     
+
+                   </div>           
+               
+             </div>
+           
+   <div class="container my-5 text-center d-flex align-items-center justify-content-center vh-100 d-none ">
+        <div class="group m-auto w-75 p-5">
+            <h1 id="username">Welcome yousef</h1>
+        </div>
+    </div>
+
+
+
+
+
+     <script src="js/bootstrap.bundle.min.js"></script>
+     <script src="js/main.js"></script>
+</body>
+
+</html>
